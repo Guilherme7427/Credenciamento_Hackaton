@@ -1,0 +1,8 @@
+DEV;Aline Souza;18;AS202601;Java
+DESIGN;Carlos Lima;20;AS202602;Figma
+DEV;Bruno Alves;12;AS202603;Python
+DESIGN;Amanda Costa;15;AS202604;Photoshop
+DEV;David Rocha;25;AS202605;C++
+INVALIDO;Pedro;20;AS202606
+DESIGN;Juliana Reis;19;Canva
+DEV;Lucas Silva;17;AS202607;JavaScript
